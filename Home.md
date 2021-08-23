@@ -10,7 +10,17 @@ The rewards for both normal, and lucky, voting are server executed commands. To 
 
 ## Commands
 Reload command:
-Permission: simple.vote.rewards.command.reload
+
+Permission: `simple.vote.rewards.command.reload`
+
 Aliases:
 * svreload
 * simplevoterewards
+
+Fake vote command:
+
+Permission: `simple.vote.rewards.command.test.vote`
+
+Aliases:
+* svreload fakevote <name>
+* svreload testvote <name>
