@@ -24,3 +24,11 @@ Permission: `simple.vote.rewards.command.test.vote`
 Aliases:
 * svreload fakevote <name>
 * svreload testvote <name>
+
+Vote Party Command:
+
+Permission: `simple.vote.rewards.command.vote.party`
+
+Aliases:
+* voteparty
+* vp
